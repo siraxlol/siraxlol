@@ -33,18 +33,9 @@ J'aime comprendre comment fonctionnent les systèmes, identifier leurs faiblesse
 
 Je développe mes compétences à travers les CTF, les laboratoires pratiques, les recherches personnelles et les projets techniques.
 
-### 🎯 Mes objectifs
-
-- 🔴 Évoluer vers le métier de Red Teamer.
-- 🌐 Approfondir le Web Application Penetration Testing.
-- 🐛 Développer mes compétences en Bug Bounty.
-- 🔎 Approfondir la Digital Forensics.
-- 🏴‍☠️ Participer à davantage de compétitions CTF.
-- ⚙️ Améliorer mes compétences en exploitation et analyse de sécurité.
-
 ---
 
-## 🏆 Achievement — Ninja CTF
+## Achievement — Ninja CTF
 
 <div align="center">
 
@@ -76,28 +67,6 @@ Je développe mes compétences à travers les CTF, les laboratoires pratiques, l
 ## 🔴 Red Team & Offensive Security
 
 C'est la direction professionnelle que je souhaite prendre : **comprendre, tester et évaluer la sécurité des systèmes du point de vue offensif**, dans des environnements autorisés.
-
-| Domaine | Intérêts |
-| :--- | :--- |
-| 🔴 Red Team | Sécurité offensive et simulations d'attaques |
-| 🌐 Web Pentesting | Analyse de sécurité des applications web |
-| 🐛 Bug Bounty | Recherche et signalement responsable de vulnérabilités |
-| 🔎 Digital Forensics | Analyse de traces et investigations numériques |
-| 🏴‍☠️ CTF | Challenges techniques et résolution de problèmes |
-| 🐧 Linux | Systèmes et administration |
-| 🌐 Networking | Protocoles et sécurité réseau |
-
-### Web Application Security
-
-Quelques sujets que je souhaite approfondir :
-
-- SQL Injection
-- Cross-Site Scripting (XSS)
-- Server-Side Request Forgery (SSRF)
-- Broken Access Control
-- Authentication & Session Security
-- File Upload Vulnerabilities
-- API Security
 
 ### Grey Hat Mindset
 
