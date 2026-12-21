@@ -158,23 +158,6 @@ Je souhaite approfondir :
 - L'analyse de fichiers et d'artefacts.
 - La compréhension des incidents de sécurité.
 
----
-
-## <img src="https://api.iconify.design/lucide/folder-code.svg?color=%236EA8FE" width="22" /> Projects & Write-ups
-
-Je souhaite utiliser GitHub pour documenter mon évolution et partager mes travaux techniques.
-
-| Catégorie | Contenu |
-|:---|:---|
-| Web Pentest | Notes et laboratoires de sécurité web |
-| Python | Scripts et automatisation |
-| Linux | Outils et scripts Bash |
-| CTF | Write-ups et challenges résolus |
-| Forensics | Exercices et analyses numériques |
-
-*Mes projets et write-ups seront ajoutés progressivement.*
-
----
 
 ## <img src="https://api.iconify.design/lucide/award.svg?color=%236EA8FE" width="22" /> Certifications
 
