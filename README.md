@@ -72,13 +72,6 @@ Je développe mes compétences à travers les CTF, les laboratoires pratiques, l
 
 C'est la direction professionnelle que je souhaite prendre : **comprendre, tester et évaluer la sécurité des systèmes du point de vue offensif**, dans des environnements autorisés.
 
-### Grey Hat Mindset
-
-Je m'intéresse à la culture Grey Hat et à la recherche de vulnérabilités.
-
-Mon approche reste orientée vers l'apprentissage, les environnements de test et le signalement responsable des failles, dans le respect des autorisations.
-
----
 
 ## <img src="https://api.iconify.design/lucide/terminal.svg?color=%236EA8FE" width="22" /> Technical Stack
 
