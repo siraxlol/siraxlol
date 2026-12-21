@@ -1,141 +1,173 @@
+ <div align="center">
 
-<div align="center">
+# `SIRAX`
 
-# 💜 `SIRAX`
+### Étudiant en cybersécurité · CTF Player · Linux Enthusiast
 
-### `Étudiant en cybersécurité | Linux enthusiast | CTF player`
+<img src="https://img.shields.io/badge/CYBERSECURITY-STUDENT-1F3881?style=for-the-badge" />
+<img src="https://img.shields.io/badge/CTF-PLAYER-333333?style=for-the-badge" />
+<img src="https://komarev.com/ghpvc/?username=sirax&label=VISITES&color=1F3881&style=for-the-badge" />
 
-![Profile Views](https://komarev.com/ghpvc/?username=sirax&label=Visites&color=8b5cf6&style=for-the-badge)
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Bienvenue+sur+mon+profil+GitHub+!;Passionn%C3%A9+de+cybers%C3%A9curit%C3%A9;Linux+%7C+Python+%7C+Bash+%7C+Networking;Learning+%2C+Practicing+%2C+Improving" alt="Animation de présentation" />
+*Explorer. Comprendre. Tester. Sécuriser.*
 
 </div>
 
 ---
 
-## 🧑‍💻 À propos de moi
+## `01` — À propos de moi
 
 ```bash
 ┌──(sirax㉿kali)-[~]
 └─$ whoami
 ```
 
-Salut ! Moi c'est **sirax** 👋
+Salut, moi c'est **sirax** !
 
-Je suis étudiant en **cybersécurité**, passionné par l'informatique, les systèmes Linux et la sécurité des réseaux.
+Je suis étudiant en **cybersécurité**, passionné par les systèmes informatiques, Linux, les réseaux et la sécurité offensive.
 
-J'aime apprendre, expérimenter et développer mes compétences à travers des exercices pratiques, des laboratoires et des challenges de cybersécurité.
+J'aime apprendre en pratiquant, relever des défis techniques et approfondir mes connaissances à travers des environnements de laboratoire et des compétitions CTF.
 
-🎯 **Mes objectifs :**
+### Mes objectifs
+
 - Approfondir mes connaissances en cybersécurité.
-- Améliorer mes compétences sous Linux.
-- Développer mes capacités en programmation et scripting.
+- Développer mes compétences en Linux et en scripting.
+- Progresser en pentesting et en sécurité réseau.
 - Participer à des compétitions CTF.
-- Découvrir de nouvelles techniques et technologies.
+- Continuer à apprendre et partager mes découvertes.
 
 ---
 
-## ⚡ Compétences techniques
-
-### 🐧 Systèmes & programmation
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=linux,python,bash&theme=dark" />
-</p>
-
-### 🌐 Réseaux & cybersécurité
-
-<p align="left">
-<img src="https://img.shields.io/badge/Networking-0B1220?style=for-the-badge&logo=cisco&logoColor=38BDF8" />
-<img src="https://img.shields.io/badge/Cybersecurity-0B1220?style=for-the-badge&logo=kalilinux&logoColor=8B5CF6" />
-<img src="https://img.shields.io/badge/CTF-0B1220?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
-</p>
-
----
-
-## 🏴‍☠️ Plateformes de cybersécurité
-
-Je développe mes compétences à travers différentes plateformes d'entraînement.
-
-<p align="center">
-
-<a href="https://www.root-me.org/">
-<img src="https://img.shields.io/badge/Root--Me-181717?style=for-the-badge&logo=target&logoColor=white" />
-</a>
-
-<a href="https://tryhackme.com/">
-<img src="https://img.shields.io/badge/TryHackMe-212C42?style=for-the-badge&logo=tryhackme&logoColor=red" />
-</a>
-
-<a href="https://www.hackthebox.com/">
-<img src="https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
-</a>
-
-<a href="https://ctftime.org/">
-<img src="https://img.shields.io/badge/CTFtime-181717?style=for-the-badge&logo=clockify&logoColor=white" />
-</a>
-
-</p>
-
----
-
-## 🏆 Certifications
-
-> 📚 Section en cours de construction.
-
-Les certifications obtenues seront présentées ici avec leurs organismes et leurs liens de vérification.
-
----
-
-## 🚩 CTF & Challenges
-
-J'aime relever des défis techniques pour développer mes connaissances en sécurité informatique.
-
-| Plateforme | Progression |
-|:---|:---|
-| Root-Me | En cours |
-| TryHackMe | En cours |
-| Hack The Box | En cours |
-| CTFtime | À découvrir |
-
-📝 Les write-ups et les challenges réussis seront progressivement ajoutés à mes repositories.
-
----
-
-## 🛠️ Mes projets
-
-Quelques domaines dans lesquels je souhaite développer des projets :
-
-- 🐍 Scripts Python et automatisation.
-- 🐧 Outils et scripts Bash.
-- 🌐 Expérimentations réseau.
-- 🔐 Laboratoires de cybersécurité.
-- 📝 Documentation et write-ups CTF.
-
-Retrouve mes réalisations dans mes repositories GitHub !
-
----
-
-## 📊 Statistiques GitHub
+## `02` — Compétences techniques
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=sirax&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A879FF&icon_color=38BDF8&text_color=C9D1D9" />
+<img src="https://skillicons.dev/icons?i=linux,python,bash&theme=dark" />
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirax&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A879FF&text_color=C9D1D9" />
+<br/><br/>
 
-<img width="95%" src="https://github-readme-streak-stats.herokuapp.com/?user=sirax&theme=tokyonight&hide_border=true&background=0D1117&ring=A879FF&fire=38BDF8&currStreakLabel=A879FF" />
+<img src="https://img.shields.io/badge/Linux-1F3881?style=for-the-badge&logo=linux&logoColor=white" />
+<img src="https://img.shields.io/badge/Python-333333?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Bash-1F3881?style=for-the-badge&logo=gnubash&logoColor=white" />
+<img src="https://img.shields.io/badge/Networking-333333?style=for-the-badge&logo=cisco&logoColor=white" />
 
 </div>
 
 ---
 
-## 📫 Me retrouver
+## `03` — Team CTF
+
+<div align="center">
+
+<a href="https://github.com/Enters-The-System">
+<img src="https://img.shields.io/badge/TEAM-ENTERS--THE--SYSTEM-1F3881?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+### Enters The System
+
+Je fais partie de **Enters The System**, une team orientée CTF et cybersécurité.
+
+Retrouvez notre équipe et nos projets sur GitHub :
+
+**[→ GitHub — Enters The System](https://github.com/Enters-The-System)**
+
+</div>
+
+---
+
+## `04` — Plateformes & CTF
+
+<div align="center">
+
+<a href="https://www.root-me.org/siraxlol">
+<img src="https://img.shields.io/badge/ROOT--ME-siraxlol-1F3881?style=for-the-badge&logo=target&logoColor=white" />
+</a>
+
+<a href="https://app.hackthebox.com/users/siraxlol">
+<img src="https://img.shields.io/badge/HACK_THE_BOX-siraxlol-333333?style=for-the-badge&logo=hackthebox&logoColor=white" />
+</a>
+
+<a href="#bientot-disponible">
+<img src="https://img.shields.io/badge/TRYHACKME-BIENTÔT_DISPONIBLE-555555?style=for-the-badge" />
+</a>
+
+<a href="#bientot-disponible">
+<img src="https://img.shields.io/badge/CTFTIME-BIENTÔT_DISPONIBLE-555555?style=for-the-badge" />
+</a>
+
+</div>
+
+### Mes challenges
+
+Je m'entraîne à travers différentes plateformes pour améliorer mes compétences et découvrir de nouvelles techniques.
+
+- Root-Me : challenges de cybersécurité.
+- Hack The Box : machines et laboratoires pratiques.
+- TryHackMe : parcours d'apprentissage.
+- CTFtime : compétitions et événements CTF.
+
+---
+
+## `05` — Certifications
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/CERTIFICATIONS-EN_CONSTRUCTION-1F3881?style=for-the-badge" />
+
+</div>
+
+Mes certifications seront ajoutées ici au fur et à mesure de mon parcours.
+
+---
+
+## `06` — Projets & réalisations
+
+Quelques domaines dans lesquels je développe mes connaissances :
+
+| Domaine | Description |
+|:--|:--|
+| Linux | Administration et environnement système |
+| Python | Scripts et automatisation |
+| Bash | Automatisation et outils système |
+| Réseaux | Protocoles et fonctionnement réseau |
+| Cybersécurité | Laboratoires et exercices pratiques |
+| CTF | Challenges et write-ups |
+
+Les projets et write-ups seront progressivement publiés dans mes repositories.
+
+---
+
+## `07` — GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sirax&show_icons=true&hide_border=true&bg_color=161B22&title_color=1F3881&icon_color=5B82D6&text_color=C9D1D9" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sirax&layout=compact&hide_border=true&bg_color=161B22&title_color=1F3881&text_color=C9D1D9" />
+
+</div>
+
+---
+
+## `08` — Contact & liens
 
 <div align="center">
 
 <a href="https://github.com/sirax">
-<img src="https://img.shields.io/badge/GitHub-sirax-181717?style=for-the-badge&logo=github" />
+<img src="https://img.shields.io/badge/GITHUB-SIRAX-1F3881?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://github.com/Enters-The-System">
+<img src="https://img.shields.io/badge/TEAM-ENTERS_THE_SYSTEM-333333?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<a href="https://www.root-me.org/siraxlol">
+<img src="https://img.shields.io/badge/ROOT--ME-PROFILE-1F3881?style=for-the-badge" />
+</a>
+
+<a href="https://app.hackthebox.com/users/siraxlol">
+<img src="https://img.shields.io/badge/HTB-PROFILE-333333?style=for-the-badge" />
 </a>
 
 </div>
@@ -144,10 +176,11 @@ Retrouve mes réalisations dans mes repositories GitHub !
 
 <div align="center">
 
-### 💜 `Learning today, securing tomorrow.`
+### `LEARNING NEVER STOPS.`
 
-*Merci d'avoir visité mon profil !*
+**Apprendre aujourd'hui, sécuriser demain.**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=8B5CF6&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1F3881&height=100&section=footer" />
 
 </div>
+
