@@ -72,28 +72,6 @@ Je développe mes compétences à travers les CTF, les laboratoires pratiques, l
 
 C'est la direction professionnelle que je souhaite prendre : **comprendre, tester et évaluer la sécurité des systèmes du point de vue offensif**, dans des environnements autorisés.
 
-
-## <img src="https://api.iconify.design/lucide/terminal.svg?color=%236EA8FE" width="22" /> Technical Stack
-
-<div align="center">
-
-### Operating Systems
-
-<img src="https://skillicons.dev/icons?i=linux,bash&theme=dark" />
-
-### Programming & Scripting
-
-<img src="https://skillicons.dev/icons?i=python&theme=dark" />
-
-### Networking & Security
-
-<img src="https://img.shields.io/badge/Networking-315A9B?style=for-the-badge&logo=cisco&logoColor=white" />
-<img src="https://img.shields.io/badge/Web_Security-172C55?style=for-the-badge&logo=owasp&logoColor=white" />
-<img src="https://img.shields.io/badge/Pentesting-315A9B?style=for-the-badge&logo=kalilinux&logoColor=white" />
-<img src="https://img.shields.io/badge/Digital_Forensics-172C55?style=for-the-badge&logo=securityscorecard&logoColor=white" />
-
-</div>
-
 ---
 
 ## <img src="https://api.iconify.design/lucide/flag.svg?color=%236EA8FE" width="22" /> CTF & Platforms
